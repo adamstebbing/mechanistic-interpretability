@@ -64,7 +64,9 @@ This is a toy. The models have no MLPs or LayerNorm, the language is invented, a
 
 ## Who did what
 
-The code and notebooks were written by an AI agent. The predictions, experiments and conclusions in `JOURNAL.md` are mine.
+The code and notebooks were written by an AI agent. `JOURNAL.md` is for you to write-in your predictions, experiments and conclusions in .
+
+Some of the wording can certainly be improved but I've found it's good enough for teaching myself. If you have any suggestions, feel free to open a Pull Request. All contributions are appreciated!
 
 ## Background
 

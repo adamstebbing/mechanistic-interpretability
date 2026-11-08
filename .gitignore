@@ -2,7 +2,11 @@
 Papers/
 
 # Local tool settings
+AGENTS.md
+.gemini/
 .claude/
+.agents/
+
 
 .venv/
 __pycache__/
@@ -10,3 +14,6 @@ __pycache__/
 .pytest_cache/
 .ipynb_checkpoints/
 .env
+
+# Run notebooks
+notebooks/executed/
