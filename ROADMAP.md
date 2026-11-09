@@ -8,7 +8,7 @@ Five projects, each using ideas from the one before, plus a website that explain
 |---|---|---|
 | `mi-00-optional-ml-math-review` | What maths does all of this lean on? (optional) | Ready to work through |
 | `mi-01-induction-heads` | How does a circuit form inside a tiny model? | Ready to work through |
-| `mi-02-gpt2-circuits` | Can we trace a circuit in a real model? | Outline below |
+| `mi-02-gpt2-circuits` | Can we trace a circuit in a real model? | Ready to work through |
 | `mi-03-sparse-features` | What are the units of meaning inside a model? | Outline below |
 | `mi-04-reading-thoughts` | Can we read what a model is thinking but not saying? | Outline below |
 | `mi-05-small-workspace` | Does a small model have a "workspace" for its thoughts? | Outline below |
@@ -46,7 +46,7 @@ Train tiny attention-only transformers on a made-up language. Models with two la
 - *A Mathematical Framework for Transformer Circuits* (in `Papers/`). Read up to the one-layer section after notebook 2, and the two-layer section after notebook 4. It is dense, so skimming is fine.
 - *In-context Learning and Induction Heads* (Olsson et al., 2022). Not in `Papers/`; free at transformer-circuits.pub.
 
-## Project 2: Trace a circuit in a real model (outline)
+## Project 2: Trace a circuit in a real model
 
 Find how GPT-2 small completes "When Mary and John went to the store, John gave a drink to ___".
 
