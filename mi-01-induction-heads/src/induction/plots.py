@@ -94,3 +94,40 @@ def bars(values, title, ylabel, ax=None):
     ax.grid(False, axis="x")
     ax.set(title=title, ylabel=ylabel)
     return ax
+
+
+def attention_row(pattern, position, title=None):
+    """One row of an attention pattern as bars: how a single position shares its attention."""
+    row = np.asarray(pattern)[int(position), : int(position) + 1]
+    fig, ax = plt.subplots(figsize=(7.5, 3.0), layout="constrained")
+    colours = [SERIES[1] if i == row.argmax() else SERIES[0] for i in range(len(row))]
+    ax.bar(range(len(row)), row, color=colours, width=0.85)
+    ax.set(xlim=(-1, 64), ylim=(0, max(row.max() * 1.15, 0.2)), xlabel="position being looked at",
+           ylabel="share of attention",
+           title=title or f"Where position {int(position)} looks (orange = its favourite, shares add up to 1)")
+    return fig
+
+
+def residual_diagram():
+    """A schematic of the residual stream: a whiteboard that parts read from and add to."""
+    from matplotlib.patches import FancyBboxPatch
+
+    fig, ax = plt.subplots(figsize=(7.6, 4.4), layout="constrained")
+    ax.set_xlim(0, 10)
+    ax.set_ylim(0, 8)
+    ax.axis("off")
+    ax.add_patch(FancyBboxPatch((2.4, 0.9), 1.2, 6.2, boxstyle="round,pad=0.05", fc="#e8f1fc", ec=SERIES[0], lw=1.5))
+    ax.text(3.0, 4.0, "the residual stream\n(128 numbers,\none per position)", ha="center", va="center",
+            rotation=90, color=INK, fontsize=10)
+    ax.text(3.0, 0.35, "token + position\nwritten in at the start", ha="center", va="center", fontsize=9, color=MUTED)
+    ax.text(3.0, 7.65, "read out at the end:\nscore for every next token", ha="center", va="center", fontsize=9, color=MUTED)
+    for y, name in [(2.0, "head A"), (4.0, "head B"), (6.0, "head C")]:
+        ax.add_patch(FancyBboxPatch((6.6, y - 0.55), 2.2, 1.1, boxstyle="round,pad=0.05", fc="white", ec=SERIES[2], lw=1.5))
+        ax.text(7.7, y, name, ha="center", va="center", color=INK, fontsize=10)
+        ax.annotate("", xy=(6.55, y + 0.2), xytext=(3.65, y + 0.2),
+                    arrowprops=dict(arrowstyle="-|>", color=SERIES[0], lw=1.6))
+        ax.annotate("", xy=(3.65, y - 0.2), xytext=(6.55, y - 0.2),
+                    arrowprops=dict(arrowstyle="-|>", color=SERIES[1], lw=1.6))
+    ax.text(5.1, 6.85, "reads", color=SERIES[0], ha="center", fontsize=9)
+    ax.text(5.1, 5.1, "adds its result\n(nothing is erased)", color=SERIES[1], ha="center", fontsize=9)
+    return fig

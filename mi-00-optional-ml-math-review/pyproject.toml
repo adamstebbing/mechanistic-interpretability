@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mathreview"
+version = "0.1.0"
+description = "An optional, visual review of the maths behind machine learning and mechanistic interpretability."
+requires-python = ">=3.10"
+license = "MIT"
+dependencies = ["numpy", "matplotlib", "ipywidgets", "jupyterlab", "ipykernel", "torch>=2.4"]
+
+[project.optional-dependencies]
+dev = ["pytest", "nbformat", "nbclient"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

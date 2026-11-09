@@ -22,14 +22,16 @@ In the two-layer model, one head writes a note at each position saying which tok
 
 | Notebook | What it covers |
 |---|---|
-| [0. Primer](notebooks/00_primer.ipynb) | Vectors, matrices, loss and training |
+| [0. Primer](notebooks/00_primer.ipynb) | A recap of vectors, matrices, loss and training |
 | [1. Inside a transformer](notebooks/01_inside_a_transformer.ipynb) | The residual stream and attention |
 | [2. One layer or two?](notebooks/02_one_layer_or_two.ipynb) | What the second layer makes possible |
 | [3. Finding the heads](notebooks/03_finding_the_heads.ipynb) | Attention patterns and ablation |
 | [4. Reading the mechanism](notebooks/04_reading_the_mechanism.ipynb) | The circuit, from the weights and by experiment |
 | [5. Your experiments](notebooks/05_your_experiments.ipynb) | Open questions |
 
-These start without outputs so you can predict each result before seeing it. **To see the results without running anything, use [`notebooks/executed/`](notebooks/executed).**
+New to the maths? The optional [lesson 0](../mi-00-optional-ml-math-review) teaches it slowly from school algebra, and the primer says which part covers what.
+
+Each notebook shows a picture first, asks for a guess before the answer (**Predict**), and ends sections with quick questions that give feedback (**Check yourself**). The notebooks start without outputs so you can predict each result before seeing it. **To see the results without running anything, use [`notebooks/executed/`](notebooks/executed).** There the sliders and quizzes appear as plain text, with answers folded away.
 
 ## Run it
 
@@ -45,7 +47,7 @@ jupyter lab
 
 The third line is for NVIDIA GPUs. Skip it to get the default build for your system. On macOS or Linux, activate with `source .venv/bin/activate`.
 
-- `python -m pytest` runs the tests.
+- `python -m pytest` runs the tests and every notebook top to bottom (a few minutes).
 - `python scripts/train_all.py` retrains every model, which took about 7 minutes on an RTX 2070 SUPER. It overwrites the included models, and exact numbers can vary slightly between machines.
 
 ## What's inside

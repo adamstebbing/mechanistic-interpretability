@@ -6,6 +6,7 @@ Five projects, each using ideas from the one before, plus a website that explain
 
 | Folder | Question it answers | Status |
 |---|---|---|
+| `mi-00-optional-ml-math-review` | What maths does all of this lean on? (optional) | Ready to work through |
 | `mi-01-induction-heads` | How does a circuit form inside a tiny model? | Ready to work through |
 | `mi-02-gpt2-circuits` | Can we trace a circuit in a real model? | Outline below |
 | `mi-03-sparse-features` | What are the units of meaning inside a model? | Outline below |
@@ -19,7 +20,11 @@ Five projects, each using ideas from the one before, plus a website that explain
 
 ## How each project works
 
-An agent writes the code. You do the scientific thinking:
+An agent writes the code. You do the scientific thinking.
+
+**If the maths is unfamiliar,** start with the optional lesson 0, `mi-00-optional-ml-math-review`: eight short notebooks from school algebra up to gradient descent and PyTorch. Every notebook in the series teaches the same way: a picture or slider first, a **Predict** box before the answer, and quick **Check yourself** questions with feedback.
+
+The project loop:
 
 1. **Predict.** Write what you expect before running each key result.
 2. **Run and compare.** Being wrong is the useful part, so don't edit old predictions.
