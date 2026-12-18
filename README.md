@@ -1,0 +1,11 @@
+# Learning Mechanistic Interpretability
+
+Mechanistic interpretability is reverse engineering for neural networks: working out how a trained model computes its answers. This repo holds a series of projects in which I'm learning it.
+
+| Project | Question it answers |
+|---|---|
+| [1. Induction heads](mi-01-induction-heads) | How does a circuit form inside a tiny model? |
+
+The plan for the whole series is in [ROADMAP.md](ROADMAP.md).
+
+MIT licence.
