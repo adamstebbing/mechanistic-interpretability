@@ -6,7 +6,7 @@ Five projects, each using ideas from the one before, plus a website that explain
 
 | Folder | Question it answers | Status |
 |---|---|---|
-| `mi-00-optional-ml-math-review` | What maths does all of this lean on? (optional) | Ready to work through |
+| `mi-00-optional-ml-math-review` | What math does all of this lean on? (optional) | Ready to work through |
 | `mi-01-induction-heads` | How does a circuit form inside a tiny model? | Ready to work through |
 | `mi-02-gpt2-circuits` | Can we trace a circuit in a real model? | Ready to work through |
 | `mi-03-sparse-features` | What are the units of meaning inside a model? | Ready to work through |
@@ -22,7 +22,7 @@ Five projects, each using ideas from the one before, plus a website that explain
 
 An agent writes the code. You do the scientific thinking.
 
-**If the maths is unfamiliar,** start with the optional lesson 0, `mi-00-optional-ml-math-review`: eight short notebooks from school algebra up to gradient descent and PyTorch. Every notebook in the series teaches the same way: a picture or slider first, a **Predict** box before the answer, and quick **Check yourself** questions with feedback.
+**If the math is unfamiliar,** start with the optional lesson 0, `mi-00-optional-ml-math-review`: eight short notebooks from school algebra up to gradient descent and PyTorch. Every notebook in the series follows the same hands-on rhythm: visual intuition, a **Predict** prompt before key results, and quick **Check yourself** questions with feedback.
 
 The project loop:
 
@@ -51,7 +51,7 @@ Train tiny attention-only transformers on a made-up language. Models with two la
 Find how GPT-2 small completes "When Mary and John went to the store, John gave a drink to ___".
 
 1. Meet a real model, with the parts project 1 left out: MLPs, LayerNorm and a real tokenizer.
-2. Logit attribution: which parts push towards "Mary"?
+2. Logit attribution: which parts push toward "Mary"?
 3. Activation patching: swap activations between two prompts to test what *causes* the answer.
 4. Attribution patching: a fast approximation, and where it goes wrong.
 5. Assemble the circuit, then test whether it is enough on its own.

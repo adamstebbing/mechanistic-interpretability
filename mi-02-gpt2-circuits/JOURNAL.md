@@ -1,6 +1,6 @@
 # Journal
 
-Write predictions **before** running the cell, and don't edit them afterwards. Rough guesses are fine. A wrong prediction with a good reason teaches more than a right one without.
+Write predictions **before** running the cell, and don't edit them afterward. Rough guesses are fine. A wrong prediction with a good reason teaches more than a right one without.
 
 ## Predictions
 
@@ -46,7 +46,7 @@ Write predictions **before** running the cell, and don't edit them afterwards. R
 ### 5.2 A different sentence
 
 - Will the 18-head circuit work on a different kind of sentence, and why:
-- What happened:
+- Why we can't tell yet (and how to test it in notebook 6):
 
 ---
 
@@ -87,6 +87,6 @@ Write predictions **before** running the cell, and don't edit them afterwards. R
 
 ## Things that confused me
 
-Keep a running list. It decides what project 3 explains more slowly, and it's the raw material for the website.
+Keep a running list. It shows what to review later and gives you raw material if you write a short explainer of your own.
 
 -

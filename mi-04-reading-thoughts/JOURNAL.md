@@ -1,6 +1,6 @@
 # Journal
 
-Write predictions **before** running the cell, and don't edit them afterwards. Rough guesses are fine.
+Write predictions **before** running the cell, and don't edit them afterward. Rough guesses are fine.
 
 ## Predictions
 
@@ -55,7 +55,7 @@ Write predictions **before** running the cell, and don't edit them afterwards. R
 
 ## My own small question
 
-## Explain it (draft of the website chapter)
+## Explain it in your own words
 
 ## Questions I can answer without notes
 

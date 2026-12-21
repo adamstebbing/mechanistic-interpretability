@@ -32,7 +32,7 @@ The circuit's group names come from Wang et al. (2022). The notebooks treat them
 | [5. Assembling the circuit](notebooks/05_assembling_the_circuit.ipynb) | Testing whether 18 heads are enough |
 | [6. Your experiments](notebooks/06_your_experiments.ipynb) | Open questions |
 
-Each notebook shows a picture first, asks for a guess before the answer (**Predict**), and ends sections with quick questions that give feedback (**Check yourself**). The notebooks start without outputs so you can predict each result before seeing it. **To see the results without running anything, use [`notebooks/executed/`](notebooks/executed).** There the sliders and quizzes appear as plain text, with answers folded away.
+Each notebook asks for a guess before key results (**Predict**), includes folded intuition and math notes, and ends sections with quick questions that give feedback (**Check yourself**). The notebooks start without outputs so you can predict each result before seeing it. **To see the results without running anything, use [`notebooks/executed/`](notebooks/executed).** There the quizzes appear as plain text, with answers folded away.
 
 ## Run it
 
@@ -56,16 +56,16 @@ The third line is for NVIDIA GPUs. Skip it to get the default build for your sys
 ```
 src/circuits/    prompts, model loading, attribution, patching and chart code
 notebooks/       the guided walkthrough
-JOURNAL.md       my predictions and experiments
+JOURNAL.md       your predictions and experiments
 ```
 
 ## Limits
 
-This explains one behaviour in one model, on four templates with two names. The circuit is shown to be *sufficient for choosing between the two names* on these prompts. It is not shown to be necessary (backups cover for removed heads), and with the other heads averaged out the model almost never ranks the right name first overall. We keep every MLP in the circuit test and do not study them. The head groups are named after Wang et al. (2022), and our evidence supports their roles only in part.
+This explains one behavior in one model, on four templates with two names. The circuit is shown to be *sufficient for choosing between the two names* on these prompts. It is not shown to be necessary (backups cover for removed heads), and with the other heads averaged out the model almost never ranks the right name first overall. We keep every MLP in the circuit test and do not study them. The head groups are named after Wang et al. (2022), and our evidence supports their roles only in part.
 
 ## Who did what
 
-The code and notebooks were written by an AI agent. `JOURNAL.md` is for you to write in your predictions, experiments and conclusions.
+The code and notebooks were written by an agent. `JOURNAL.md` is for you to write your predictions, experiments, and conclusions.
 
 Some of the wording can certainly be improved but I've found it's good enough for teaching myself. If you have any suggestions, feel free to open a Pull Request. All contributions are appreciated!
 
@@ -73,6 +73,7 @@ Some of the wording can certainly be improved but I've found it's good enough fo
 
 - Wang et al., [Interpretability in the Wild: a Circuit for Indirect Object Identification in GPT-2 small](https://arxiv.org/abs/2211.00593) (2022)
 - Nanda, [Attribution Patching: Activation Patching at Industrial Scale](https://www.neelnanda.io/mechanistic-interpretability/attribution-patching) (2023)
-- Conmy et al., [Towards Automated Circuit Discovery for Mechanistic Interpretability](https://arxiv.org/abs/2304.14997) (2023)
+- Syed et al., [Attribution Patching Outperforms Automated Circuit Discovery](https://arxiv.org/abs/2310.10348) (2023)
+- Conmy et al., [Towards Automated Circuit Discovery for Mechanistic Interpretability](https://arxiv.org/abs/2304.14997) (2023) - background on automated circuit search
 
-MIT licence.
+MIT license.

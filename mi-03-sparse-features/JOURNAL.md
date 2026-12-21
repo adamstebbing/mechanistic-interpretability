@@ -1,6 +1,6 @@
 # Journal
 
-Write predictions **before** running the cell, and don't edit them afterwards. Rough guesses are fine. A wrong prediction with a good reason teaches more than a right one without.
+Write predictions **before** running the cell, and don't edit them afterward. Rough guesses are fine. A wrong prediction with a good reason teaches more than a right one without.
 
 ## Predictions
 
@@ -58,7 +58,7 @@ Write predictions **before** running the cell, and don't edit them afterwards. R
 
 ## My own experiments
 
-Choose the question, the comparison, and what result would change your mind. Suggestions are at the end of notebook 5.
+Choose the question, the comparison, and what result would change your mind. Suggestions are at the end of notebook 6.
 
 | Question | What I will compare | Result that would change my mind | What happened |
 |---|---|---|---|
@@ -68,4 +68,4 @@ Choose the question, the comparison, and what result would change your mind. Sug
 
 ## Explaining it in my own words
 
-(Draft of the website chapter, "Breaking a model into features".)
+(Explain "Breaking a model into features" in plain English, as if writing a short visual explainer.)

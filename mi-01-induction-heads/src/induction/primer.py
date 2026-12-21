@@ -67,7 +67,7 @@ def projection_chart(angle=50.0):
     ax.text(3.2, -0.35, "direction", color=MUTED, fontsize=9)
     arrow(ax, v, BLUE, "v")
     arrow(ax, along, ORANGE)
-    ax.text(along[0] / 2, -0.5 if abs(along[0]) > 0.5 else 0.5, "the part along it",
+    ax.text(along[0] / 2, -0.5 if abs(along[0]) > 0.5 else 0.5, "part along the direction",
             color=ORANGE, fontsize=9, ha="center", fontweight="bold")
     arrow(ax, rest, AQUA, origin=tuple(along), dashed=True)
     ax.text(along[0] + 0.1, along[1] + rest[1] / 2, " what is left", color=AQUA, fontsize=9)
@@ -146,7 +146,8 @@ def softmax_chart(a=2.0, b=1.0, c=0.0, d=-1.0, temperature=1.0):
     axes[1].bar(TOKENS, probs, color=BLUE)
     for i, p in enumerate(probs):
         axes[1].text(i, p + 0.02, f"{p:.2f}", ha="center", fontsize=9, color=INK)
-    axes[1].set(title=f"Probabilities (temperature {temperature:.1f}): add up to 1", ylim=(0, 1.1))
+    title = "Probabilities: add up to 1" if temperature == 1.0 else f"Probabilities (temperature {temperature:.1f}): add up to 1"
+    axes[1].set(title=title, ylim=(0, 1.1))
     return fig
 
 

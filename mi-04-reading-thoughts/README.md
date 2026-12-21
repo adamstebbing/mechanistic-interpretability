@@ -6,14 +6,22 @@ This project builds four reading tools from scratch, on GPT-2 small and one smal
 
 ## The short version
 
-| Tool | What it does | What I found |
-|---|---|---|
-| Logit lens | Reads each layer's state as next-word guesses | Good at late layers, poor early. Shows what comes *next*, not what is *here* |
-| Linear probe | Finds a concept (review sentiment) with a small classifier | Reads perfectly from layer 0, but removing it only matters at layers 9 to 11. Found is not used |
-| Concept direction | Refusal, as the difference between harmful and harmless requests | Removing it took held-out refusals from 100% to 0%. Adding it made the model refuse harmless requests |
-| Jacobian lens (J-lens) | Translates a state to the output basis first, then to words | My from-scratch version matches the published GPT-2 lens (cosine 0.96 to 0.998). Better than the logit lens at keeping the current word readable in middle layers, worse at predicting the next word |
+| Tool | What it does |
+|---|---|
+| Logit lens | Reads each layer's state as next-word guesses |
+| Linear probe | Finds a concept (review sentiment) with a small classifier |
+| Concept direction | Isolates refusal as the difference between harmful and harmless requests |
+| Jacobian lens (J-lens) | Translates a state to the output basis first, then to words |
 
-Swapping one country for another inside GPT-2 at the word "France" moved the answer towards the new capital for every pair tested, and more than a random-direction control.
+<details><summary>Spoiler: summary of what we found (open after working through the notebooks)</summary>
+
+- **Logit lens:** Good at late layers, poor early. Shows what comes *next* rather than the concept sitting at the current token.
+- **Linear probe:** Reads sentiment reliably from layer 0, while single-layer removal only matters at layers 9 to 11 (later layers rebuild it from the adjective token).
+- **Concept direction:** Removing the refusal direction took held-out refusals from 100% to 0%, and adding it made the model refuse harmless requests.
+- **Jacobian lens (J-lens):** Our from-scratch version matches the published GPT-2 lens (cosine 0.96 to 0.998). It beats the logit lens at keeping the current word readable in middle layers, and loses at predicting the immediate next word.
+- **Concept swaps:** Swapping one country for another inside GPT-2 at the country tokens moved the answer toward the new capital for every pair tested, beating a random-direction control.
+
+</details>
 
 ## Work through it
 
@@ -50,7 +58,7 @@ jupyter lab
 src/thoughts/   model access, lenses, probes, directions, J-lens, swap
 notebooks/      the guided walkthrough
 results/        my J-lens fit for GPT-2 small
-JOURNAL.md      my predictions and experiments
+JOURNAL.md      your predictions and experiments
 ```
 
 ## Limits
@@ -63,7 +71,7 @@ JOURNAL.md      my predictions and experiments
 
 ## Who did what
 
-The code and notebooks were written by an agent. `JOURNAL.md` is for you to write your predictions, experiments and conclusions in.
+The code and notebooks were written by an agent. `JOURNAL.md` is for you to write your predictions, experiments, and conclusions.
 
 ## Background
 
@@ -71,4 +79,4 @@ The code and notebooks were written by an agent. `JOURNAL.md` is for you to writ
 - Gurnee et al., [Verbalizable Representations Form a Global Workspace in Language Models](https://transformer-circuits.pub/2026/workspace/index.html) (2026), and the authors' [code](https://github.com/anthropics/jacobian-lens)
 - Published lenses: [neuronpedia/jacobian-lens](https://huggingface.co/neuronpedia/jacobian-lens)
 
-MIT licence.
+MIT license.

@@ -13,13 +13,13 @@ It is the third in a series of projects in which I'm learning mechanistic interp
 | [1. Superposition](notebooks/01_superposition.ipynb) | A toy model that stores 5 ideas in 2 dimensions |
 | [2. A sparse autoencoder on the toy](notebooks/02_sparse_autoencoder_toy.ipynb) | Recovering hidden features when we have an answer key |
 | [3. An SAE on GPT-2](notebooks/03_sae_on_gpt2.ipynb) | Training one on a real model, and comparing it with a published one |
-| [4. Reading features](notebooks/04_reading_features.ipynb) | Labelling a feature, then testing the label on text you haven't seen |
+| [4. Reading features](notebooks/04_reading_features.ipynb) | Labeling a feature, then testing the label on text you haven't seen |
 | [5. Pushing features, and the limits](notebooks/05_steering_and_limits.ipynb) | Steering the model, and what an SAE fails to capture |
 | [6. The circuit, in features](notebooks/06_the_circuit_in_features.ipynb) | Project 2's name-picking circuit, described in features instead of heads |
 
-Each notebook shows a picture first, asks for a guess before the answer (**Predict**), and ends sections with quick questions that give feedback (**Check yourself**). The notebooks start without outputs so you can predict each result before seeing it. **To see the results without running anything, use [`notebooks/executed/`](notebooks/executed).** There the sliders and quizzes appear as plain text, with answers folded away.
+Each notebook pairs hands-on code and charts with **Predict** prompts before key results, folded intuition notes, and **Check yourself** questions with feedback. The notebooks start without outputs so you can predict each result before seeing it. **To see the results without running anything, use [`notebooks/executed/`](notebooks/executed).** There the sliders and quizzes appear as plain text, with answers folded away.
 
-The maths is covered by the optional [lesson 0](../mi-00-optional-ml-math-review). Notebook 1 of project 1 is a good warm-up for vectors in a residual stream.
+The math is covered by the optional [lesson 0](../mi-00-optional-ml-math-review) (especially [notebook 8](../mi-00-optional-ml-math-review/notebooks/08_rank_superposition_and_pytorch.ipynb) on rank and superposition). Notebook 1 of project 1 is a good warm-up for vectors in a residual stream.
 
 ## Run it
 
@@ -46,7 +46,7 @@ src/sparsefeatures/   toy model, SAE, GPT-2 helpers, the name-picking task, anal
 notebooks/            the guided walkthrough
 models/               the trained SAE
 results/              its training record
-JOURNAL.md            my predictions and experiments
+JOURNAL.md            your predictions and experiments
 ```
 
 ## Limits
@@ -57,7 +57,7 @@ The circuit analysis in notebook 6 reads one layer through one SAE. It shows tha
 
 ## Who did what
 
-The code and notebooks were written by an agent. `JOURNAL.md` is for you to write in your predictions, experiments and conclusions.
+The code and notebooks were written by an agent. `JOURNAL.md` is for you to write your predictions, experiments, and conclusions.
 
 ## Background
 
@@ -69,4 +69,4 @@ The code and notebooks were written by an agent. `JOURNAL.md` is for you to writ
 - Gurnee et al., [Finding Neurons in a Haystack](https://arxiv.org/abs/2305.01610) (2023)
 - Marks et al., [Sparse Feature Circuits](https://arxiv.org/abs/2403.19647) (2024)
 
-MIT licence.
+MIT license.

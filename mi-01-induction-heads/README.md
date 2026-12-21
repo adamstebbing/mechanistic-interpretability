@@ -29,7 +29,7 @@ In the two-layer model, one head writes a note at each position saying which tok
 | [4. Reading the mechanism](notebooks/04_reading_the_mechanism.ipynb) | The circuit, from the weights and by experiment |
 | [5. Your experiments](notebooks/05_your_experiments.ipynb) | Open questions |
 
-New to the maths? The optional [lesson 0](../mi-00-optional-ml-math-review) teaches it slowly from school algebra, and the primer says which part covers what.
+New to the math? The optional [lesson 0](../mi-00-optional-ml-math-review) teaches it slowly from school algebra, and the primer says which part covers what.
 
 Each notebook shows a picture first, asks for a guess before the answer (**Predict**), and ends sections with quick questions that give feedback (**Check yourself**). The notebooks start without outputs so you can predict each result before seeing it. **To see the results without running anything, use [`notebooks/executed/`](notebooks/executed).** There the sliders and quizzes appear as plain text, with answers folded away.
 
@@ -57,16 +57,16 @@ src/induction/   the model, data, training, analysis and chart code
 notebooks/       the guided walkthrough
 models/          five small trained models
 results/         training curves
-JOURNAL.md       my predictions and experiments
+JOURNAL.md       your predictions and experiments
 ```
 
 ## Limits
 
-This is a toy. The models have no MLPs or LayerNorm, the language is invented, and the task was designed to need this circuit. It shows how induction heads *can* work, not how much of a large model's behaviour they explain. One result is still unexplained: the circuit appears to use more than the current token when searching (see notebook 4).
+This is a toy. The models have no MLPs or LayerNorm, the language is invented, and the task was designed to need this circuit. It shows how induction heads *can* work, not how much of a large model's behavior they explain. One result is still unexplained: the circuit appears to use more than the current token when searching (see notebook 4).
 
 ## Who did what
 
-The code and notebooks were written by an AI agent. `JOURNAL.md` is for you to write-in your predictions, experiments and conclusions in .
+The code and notebooks were written by an agent. `JOURNAL.md` is for you to write your predictions, experiments, and conclusions.
 
 Some of the wording can certainly be improved but I've found it's good enough for teaching myself. If you have any suggestions, feel free to open a Pull Request. All contributions are appreciated!
 
@@ -75,4 +75,4 @@ Some of the wording can certainly be improved but I've found it's good enough fo
 - Elhage et al., [A Mathematical Framework for Transformer Circuits](https://transformer-circuits.pub/2021/framework/index.html) (2021)
 - Olsson et al., [In-context Learning and Induction Heads](https://transformer-circuits.pub/2022/in-context-learning-and-induction-heads/index.html) (2022)
 
-MIT licence.
+MIT license.

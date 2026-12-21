@@ -3,7 +3,7 @@
     f = relu(W_enc (x - b_dec) + b_enc)       the feature activations (mostly zero)
     x_hat = W_dec f + b_dec                   the reconstruction
 
-Training minimises  mean squared error + l1 * sum(f * |decoder column norm|),  so
+Training minimizes  mean squared error + l1 * sum(f * |decoder row norm|),  so
 the model is pushed to explain x with as few active features as possible.
 """
 

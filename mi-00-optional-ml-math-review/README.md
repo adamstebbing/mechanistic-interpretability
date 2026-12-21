@@ -1,6 +1,6 @@
-# Lesson 0 (optional): the maths behind machine learning
+# Lesson 0 (optional): the math behind machine learning
 
-A gentle, visual review of the maths that machine learning and mechanistic interpretability lean on. It starts from school algebra and basic Python. No calculus, no linear algebra, no PyTorch needed.
+A gentle, visual review of the math that machine learning and mechanistic interpretability lean on. It starts from school algebra and basic Python - no calculus, linear algebra, or PyTorch required.
 
 If the other projects ever feel like they assume too much, this is the place to come back to. If you already know a topic, skip it.
 
@@ -13,7 +13,7 @@ If the other projects ever feel like they assume too much, this is the place to 
 
 ## Work through it
 
-About 30 to 45 minutes each. Each leans on the ones before it.
+About 15 to 30 minutes each. Each notebook builds on the ones before it.
 
 | Notebook | What it covers | Used later for |
 |---|---|---|
@@ -49,7 +49,7 @@ On macOS or Linux, activate with `source .venv/bin/activate`. The sliders, predi
 ```
 src/mathreview/   chart, quiz and prediction helpers
 notebooks/        the eight lessons
-tests/            checks on the maths, the marking and the notebooks
+tests/            checks on the math, grading, and notebooks
 ```
 
 Then on to [project 1](../mi-01-induction-heads).

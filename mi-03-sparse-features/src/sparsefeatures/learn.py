@@ -1,6 +1,6 @@
-"""Learning widgets: predict-then-reveal prompts, self-marking quizzes and sliders.
+"""Learning widgets: predict-then-reveal prompts, self-marking quizzes, and sliders.
 
-This is a copy of the lesson 0 helper, so that this project stands on its own.
+This is a copy of the lesson 0 helper, so this project stands on its own.
 
 In JupyterLab these are interactive. With SPARSE_STATIC=1 (used to make the
 `executed/` copies, which cannot run widgets) they print as plain text, with the
@@ -25,8 +25,12 @@ def _folded(summary, body):
     display(Markdown(f"<details><summary>{summary}</summary>\n\n{body}\n\n</details>"))
 
 
+def _is_int_spec(spec):
+    return all(isinstance(v, int) and not isinstance(v, bool) for v in spec)
+
+
 def grade_choice(chosen, answer, tries, why, hint=None):
-    """Mark a multiple-choice answer. Returns (message, finished). `tries` counts earlier wrong tries."""
+    """Grade a multiple-choice answer. Returns (message, finished). `tries` counts earlier wrong tries."""
     if chosen is None:
         return "Pick an option first.", False
     if chosen == answer:
@@ -37,7 +41,7 @@ def grade_choice(chosen, answer, tries, why, hint=None):
 
 
 def grade_number(text, answer, tries, why, tolerance=0.05, hint=None):
-    """Mark a typed number. Returns (message, finished). Right within `tolerance` (relative)."""
+    """Grade a typed number. Returns (message, finished). Right within `tolerance` (relative)."""
     try:
         value = float(text.strip())
     except ValueError:
@@ -49,14 +53,16 @@ def grade_number(text, answer, tries, why, tolerance=0.05, hint=None):
     return "❌ Not quite. " + (hint or "Try working it out step by step."), False
 
 
-def predict(prompt, answer, placeholder="Write your guess here, even a rough one..."):
-    """Ask for a guess first. The answer unlocks only after you have typed something."""
+def predict(prompt, answer=None, placeholder="Write your guess here, even a rough one..."):
+    """Ask for a guess first. The answer (or next-step note) unlocks only after you have typed something."""
     if STATIC:
         display(Markdown(f"**Predict.** {prompt}"))
-        _folded("Show the answer after guessing", answer)
+        if answer:
+            _folded("Show the answer after guessing", answer)
         return
     box = widgets.Textarea(placeholder=placeholder, layout=widgets.Layout(width="95%", height="70px"))
-    button = widgets.Button(description="Reveal", icon="eye", disabled=True, button_style="info")
+    label = "Reveal" if answer else "Lock in guess"
+    button = widgets.Button(description=label, icon="eye" if answer else "check", disabled=True, button_style="info")
     out = widgets.Output()
 
     def typed(change):
@@ -65,7 +71,7 @@ def predict(prompt, answer, placeholder="Write your guess here, even a rough one
     def reveal(_):
         with out:
             out.clear_output()
-            display(Markdown(answer))
+            display(Markdown(answer or "Guess noted - run the next cell to compare it with the output."))
         button.disabled = True
 
     box.observe(typed, names="value")
@@ -74,7 +80,7 @@ def predict(prompt, answer, placeholder="Write your guess here, even a rough one
     display(widgets.VBox([box, button, out]))
 
 
-def quiz(question, options, answer, why, hint=None):
+def quiz(question, options, answer, why, hint=None, prefix="**Check yourself.** "):
     """A multiple-choice question. `answer` is the index of the right option.
 
     A wrong choice gives the hint and lets you try again; the full explanation
@@ -82,7 +88,7 @@ def quiz(question, options, answer, why, hint=None):
     """
     if STATIC:
         listing = "\n".join(f"- **{LETTERS[i]}.** {text}" for i, text in enumerate(options))
-        display(Markdown(f"**Check yourself.** {question}\n\n{listing}"))
+        display(Markdown(f"{prefix}{question}\n\n{listing}"))
         _folded("Show the answer", f"**{LETTERS[answer]}.** {why}")
         return
     choice = widgets.RadioButtons(options=[(f"{LETTERS[i]}. {t}", i) for i, t in enumerate(options)],
@@ -101,14 +107,14 @@ def quiz(question, options, answer, why, hint=None):
         button.disabled = finished
 
     button.on_click(check)
-    display(Markdown(f"**Check yourself.** {question}"))
+    display(Markdown(f"{prefix}{question}"))
     display(widgets.VBox([choice, button, out]))
 
 
-def number_quiz(question, answer, why, tolerance=0.05, hint=None):
+def number_quiz(question, answer, why, tolerance=0.05, hint=None, prefix="**Check yourself.** "):
     """Type a number. Counts as right within `tolerance` (relative, or absolute near zero)."""
     if STATIC:
-        display(Markdown(f"**Check yourself.** {question}"))
+        display(Markdown(f"{prefix}{question}"))
         _folded("Show the answer", f"**{answer:g}.** {why}")
         return
     box = widgets.Text(placeholder="type a number", layout=widgets.Layout(width="200px"))
@@ -126,12 +132,12 @@ def number_quiz(question, answer, why, tolerance=0.05, hint=None):
         button.disabled = finished
 
     button.on_click(check)
-    display(Markdown(f"**Check yourself.** {question}"))
+    display(Markdown(f"{prefix}{question}"))
     display(widgets.HBox([box, button]))
     display(out)
 
 
-def explore(draw, sliders, show=None):
+def explore(draw, sliders, show=None, continuous_update=False):
     """Draw a chart that you can steer with sliders.
 
     draw:    a function taking keyword arguments and returning a matplotlib Figure
@@ -145,10 +151,17 @@ def explore(draw, sliders, show=None):
             plt.show()
             plt.close(fig)
         return
-    controls = {name: widgets.FloatSlider(min=lo, max=hi, step=step, value=start, description=name,
-                                          continuous_update=True, readout_format=".2f",
-                                          layout=widgets.Layout(width="420px"))
-                for name, (lo, hi, step, start) in sliders.items()}
+    controls = {}
+    for name, spec in sliders.items():
+        lo, hi, step, start = spec
+        if _is_int_spec(spec):
+            controls[name] = widgets.IntSlider(min=lo, max=hi, step=step, value=start, description=name,
+                                               continuous_update=continuous_update,
+                                               layout=widgets.Layout(width="420px"))
+        else:
+            controls[name] = widgets.FloatSlider(min=lo, max=hi, step=step, value=start, description=name,
+                                                 continuous_update=continuous_update, readout_format=".2f",
+                                                 layout=widgets.Layout(width="420px"))
     out = widgets.interactive_output(lambda **kw: _redraw(draw, kw), controls)
     display(widgets.VBox(list(controls.values()) + [out]))
 
