@@ -4,7 +4,7 @@ The workspace paper (Gurnee et al., 2026) argues that large language models hold
 
 ## The short version
 
-| Test | What it asks | What I found (0.5B / 1.5B) |
+| Test | What it asks | What we found (0.5B / 1.5B) |
 |---|---|---|
 | Method check | Do the tools work on these models? | The swap works on easy cases (58% of trials, 80 to 90% for countries). The lens as a *reader* is weak: the hidden word is in its top 10 for about a third of prompts, mostly in late layers, and it is not clearly better than the logit lens |
 | Report | Does swapping a concept change what the model says it is thinking of? | Yes: 68% / 57% of swaps, against 7% / 9% for a random direction |
@@ -41,6 +41,8 @@ pip install -e ".[dev]"
 jupyter lab
 ```
 
+The third line is for NVIDIA GPUs. Skip it to get the default build for your system. On macOS or Linux, activate with `source .venv/bin/activate`.
+
 - `python -m pytest` runs the tests and every notebook (about 40 minutes).
 - `python scripts/fit_jlens.py 64` refits the 0.5B lens (about 20 minutes on an RTX 2070 SUPER). It overwrites `results/jlens_qwen05.pt`.
 - `python scripts/run_notebooks.py` regenerates `notebooks/executed/` and `results/*.json`. Pass notebook numbers (`03 05`) to run only those.
@@ -50,9 +52,9 @@ jupyter lab
 ```
 src/workspace/   model access, lens, edits (swap, ablate), the five experiments
 notebooks/       the guided walkthrough
-prompts/         the authors' prompt sets (Apache-2.0, see the licence file there)
-results/         my 0.5B lens, and each notebook's headline numbers (read by notebook 6)
-JOURNAL.md       my predictions and experiments
+prompts/         the authors' prompt sets (Apache-2.0, see the license file there)
+results/         the 0.5B lens, and each notebook's headline numbers (read by notebook 6)
+JOURNAL.md       your predictions and experiments
 ```
 
 ## Limits
@@ -75,4 +77,4 @@ The code and notebooks were written by an agent. `JOURNAL.md` is for you to writ
 - Baars, *A Cognitive Theory of Consciousness* (1988), and Dehaene and Changeux, *Experimental and Theoretical Approaches to Conscious Processing* (Neuron, 2011), for the human theory
 - Open Problems in Mechanistic Interpretability ([2501.16496](https://arxiv.org/abs/2501.16496))
 
-MIT licence for the code; the prompt sets in `prompts/` are the authors' and are Apache-2.0.
+MIT license for the code; the prompt sets in `prompts/` are the authors' and are Apache-2.0.

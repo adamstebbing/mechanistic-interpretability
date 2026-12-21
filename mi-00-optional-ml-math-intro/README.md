@@ -52,4 +52,10 @@ notebooks/        the eight lessons
 tests/            checks on the math, grading, and notebooks
 ```
 
+## Who did what
+
+The code and notebooks were written by an agent.
+
 Then on to [project 1](../mi-01-induction-heads).
+
+MIT license.

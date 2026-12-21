@@ -48,6 +48,8 @@ pip install -e ".[dev]"
 jupyter lab
 ```
 
+The third line is for NVIDIA GPUs. Skip it to get the default build for your system. On macOS or Linux, activate with `source .venv/bin/activate`.
+
 - `python -m pytest` runs the tests and every notebook (about 15 minutes).
 - `python scripts/fit_jlens.py 64` refits the J-lens (about 10 minutes on an RTX 2070 SUPER). It overwrites `results/jlens_gpt2.pt`.
 - `python scripts/run_notebooks.py` regenerates `notebooks/executed/`.
@@ -57,7 +59,7 @@ jupyter lab
 ```
 src/thoughts/   model access, lenses, probes, directions, J-lens, swap
 notebooks/      the guided walkthrough
-results/        my J-lens fit for GPT-2 small
+results/        the J-lens fit for GPT-2 small
 JOURNAL.md      your predictions and experiments
 ```
 

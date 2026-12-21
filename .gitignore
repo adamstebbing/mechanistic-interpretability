@@ -1,8 +1,9 @@
 # Papers are third-party copyrighted work
 Papers/
 
-# Local tool settings
+# Local tool settings and personal notes
 AGENTS.md
+ROADMAP.md
 .gemini/
 .claude/
 .agents/

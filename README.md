@@ -1,6 +1,8 @@
 # Learning Mechanistic Interpretability
 
-Mechanistic interpretability is reverse engineering for neural networks: working out how a trained model computes its answers. This repo holds a series of projects in which I'm learning it.
+Mechanistic interpretability is reverse engineering for neural networks: working out how a trained model computes its answers. This repo holds a series of projects in which I'm learning it, plus an interactive website that explains each project visually.
+
+**Interactive guide:** [Visual Mechanistic Interpretability](https://adamstebbing.github.io/mechanistic-interpretability/) (source in [`visual-mech-interp`](visual-mech-interp))
 
 | Project | Question it answers |
 |---|---|
@@ -10,7 +12,6 @@ Mechanistic interpretability is reverse engineering for neural networks: working
 | [3. Sparse features](mi-03-sparse-features) | What are the units of meaning inside a model? |
 | [4. Reading thoughts](mi-04-reading-thoughts) | Can we read what a model is thinking but not saying? |
 | [5. A small workspace?](mi-05-small-workspace) | Does a small model have a "workspace" for its thoughts? |
-
-The plan for the whole series is in [ROADMAP.md](ROADMAP.md).
+| [Interactive website](visual-mech-interp) | Can we explain all of this visually to someone who knows no ML? |
 
 MIT license.
