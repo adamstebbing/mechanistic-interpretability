@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "thoughts"
+version = "0.1.0"
+description = "Logit lens, probes, concept directions and a Jacobian lens, on GPT-2 small and a small chat model."
+requires-python = ">=3.10"
+license = "MIT"
+dependencies = ["torch>=2.4", "numpy", "matplotlib", "ipywidgets", "jupyterlab", "ipykernel", "transformers", "datasets", "huggingface_hub"]
+
+[project.optional-dependencies]
+dev = ["pytest", "nbformat", "nbclient"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

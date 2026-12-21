@@ -10,7 +10,7 @@ Five projects, each using ideas from the one before, plus a website that explain
 | `mi-01-induction-heads` | How does a circuit form inside a tiny model? | Ready to work through |
 | `mi-02-gpt2-circuits` | Can we trace a circuit in a real model? | Ready to work through |
 | `mi-03-sparse-features` | What are the units of meaning inside a model? | Ready to work through |
-| `mi-04-reading-thoughts` | Can we read what a model is thinking but not saying? | Outline below |
+| `mi-04-reading-thoughts` | Can we read what a model is thinking but not saying? | Ready to work through |
 | `mi-05-small-workspace` | Does a small model have a "workspace" for its thoughts? | Outline below |
 | `visual-mech-interp` | Can I explain this to someone who knows no ML? | Starts after project 1 |
 
