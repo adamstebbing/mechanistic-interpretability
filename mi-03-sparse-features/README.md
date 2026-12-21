@@ -19,7 +19,7 @@ It is the third in a series of projects in which I'm learning mechanistic interp
 
 Each notebook pairs hands-on code and charts with **Predict** prompts before key results, folded intuition notes, and **Check yourself** questions with feedback. The notebooks start without outputs so you can predict each result before seeing it. **To see the results without running anything, use [`notebooks/executed/`](notebooks/executed).** There the sliders and quizzes appear as plain text, with answers folded away.
 
-The math is covered by the optional [lesson 0](../mi-00-optional-ml-math-review) (especially [notebook 8](../mi-00-optional-ml-math-review/notebooks/08_rank_superposition_and_pytorch.ipynb) on rank and superposition). Notebook 1 of project 1 is a good warm-up for vectors in a residual stream.
+The math is covered by the optional [lesson 0](../mi-00-optional-ml-math-intro) (especially [notebook 8](../mi-00-optional-ml-math-intro/notebooks/08_rank_superposition_and_pytorch.ipynb) on rank and superposition). Notebook 1 of project 1 is a good warm-up for vectors in a residual stream.
 
 ## Run it
 

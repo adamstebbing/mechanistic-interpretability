@@ -29,7 +29,7 @@ In the two-layer model, one head writes a note at each position saying which tok
 | [4. Reading the mechanism](notebooks/04_reading_the_mechanism.ipynb) | The circuit, from the weights and by experiment |
 | [5. Your experiments](notebooks/05_your_experiments.ipynb) | Open questions |
 
-New to the math? The optional [lesson 0](../mi-00-optional-ml-math-review) teaches it slowly from school algebra, and the primer says which part covers what.
+New to the math? The optional [lesson 0](../mi-00-optional-ml-math-intro) teaches it slowly from school algebra, and the primer says which part covers what.
 
 Each notebook shows a picture first, asks for a guess before the answer (**Predict**), and ends sections with quick questions that give feedback (**Check yourself**). The notebooks start without outputs so you can predict each result before seeing it. **To see the results without running anything, use [`notebooks/executed/`](notebooks/executed).** There the sliders and quizzes appear as plain text, with answers folded away.
 

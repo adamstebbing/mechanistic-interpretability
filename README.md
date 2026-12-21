@@ -4,7 +4,7 @@ Mechanistic interpretability is reverse engineering for neural networks: working
 
 | Project | Question it answers |
 |---|---|
-| [0. Math review (optional)](mi-00-optional-ml-math-review) | What math does all of this lean on? |
+| [0. Math intro (optional)](mi-00-optional-ml-math-intro) | What math does all of this lean on? |
 | [1. Induction heads](mi-01-induction-heads) | How does a circuit form inside a tiny model? |
 | [2. GPT-2 circuits](mi-02-gpt2-circuits) | Can we trace a circuit in a real model? |
 | [3. Sparse features](mi-03-sparse-features) | What are the units of meaning inside a model? |
