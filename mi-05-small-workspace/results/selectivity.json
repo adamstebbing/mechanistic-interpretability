@@ -1,0 +1,32 @@
+{
+ "summary": {
+  "small": {
+   "n": 20,
+   "answered": 3,
+   "explicit_passage_hit": 0.2823893204331398,
+   "explicit_passage_control_hit": 0.05892130499705672,
+   "explicit_question_hit": 0.03578042481094599,
+   "explicit_question_control_hit": 0.048280424997210504,
+   "automatic_question_hit": 0.002631578966975212,
+   "automatic_question_control_hit": 0.0,
+   "adv_explicit": -0.22457651462500391,
+   "adv_explicit_ci": 0.31697702331976385,
+   "adv_automatic": -0.22928480202992813,
+   "adv_automatic_ci": 0.26534672238958146
+  },
+  "large": {
+   "n": 20,
+   "answered": 8,
+   "explicit_passage_hit": 0.11715648546814919,
+   "explicit_passage_control_hit": 0.008403458725661039,
+   "explicit_question_hit": 0.019708995521068574,
+   "explicit_question_control_hit": 0.03214285857975483,
+   "automatic_question_hit": 0.0,
+   "automatic_question_control_hit": 0.0,
+   "adv_explicit": -0.16182449618848846,
+   "adv_explicit_ci": 0.1438983036578193,
+   "adv_automatic": -0.037335609948685254,
+   "adv_automatic_ci": 0.12813183256731128
+  }
+ }
+}

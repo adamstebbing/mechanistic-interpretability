@@ -9,6 +9,7 @@ Mechanistic interpretability is reverse engineering for neural networks: working
 | [2. GPT-2 circuits](mi-02-gpt2-circuits) | Can we trace a circuit in a real model? |
 | [3. Sparse features](mi-03-sparse-features) | What are the units of meaning inside a model? |
 | [4. Reading thoughts](mi-04-reading-thoughts) | Can we read what a model is thinking but not saying? |
+| [5. A small workspace?](mi-05-small-workspace) | Does a small model have a "workspace" for its thoughts? |
 
 The plan for the whole series is in [ROADMAP.md](ROADMAP.md).
 
