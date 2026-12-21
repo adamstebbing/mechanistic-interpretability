@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Visual Mechanistic Interpretability - Reverse Engineering Neural Networks</title>
+  <meta name="description" content="A visual, interactive guide to mechanistic interpretability: from vectors and induction heads to GPT-2 circuits, sparse autoencoders, Jacobian lenses, and global workspace tests.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="progress-track" aria-hidden="true">
+    <div class="progress-bar" id="progressBar"></div>
+  </div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#overview" class="brand" data-nav="overview">
+        <span class="brand-mark" aria-hidden="true">MI</span>
+        <span class="brand-text">Visual Mechanistic Interpretability</span>
+      </a>
+      <nav class="top-nav" id="topNav" aria-label="Chapters">
+        <a href="#overview" data-nav="overview" class="nav-link active">Overview</a>
+        <a href="#ch0" data-nav="ch0" class="nav-link">0. Math</a>
+        <a href="#ch1" data-nav="ch1" class="nav-link">1. Induction</a>
+        <a href="#ch2" data-nav="ch2" class="nav-link">2. Circuits</a>
+        <a href="#ch3" data-nav="ch3" class="nav-link">3. Features</a>
+        <a href="#ch4" data-nav="ch4" class="nav-link">4. Thoughts</a>
+        <a href="#ch5" data-nav="ch5" class="nav-link">5. Workspace</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle color theme" title="Toggle light / dark mode">
+          <span class="theme-icon" id="themeIcon">☾</span>
+        </button>
+        <a class="repo-link" href="https://github.com/adamstebbing/mechanistic-interpretability" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-shell">
+    <!-- OVERVIEW -->
+    <section id="section-overview" class="chapter-view active" data-chapter="overview">
+      <div class="hero">
+        <p class="eyebrow">A Visual Field Guide - No ML Background Required</p>
+        <h1>Reverse engineering how neural networks actually think</h1>
+        <p class="lead">
+          Mechanistic interpretability is reverse engineering for neural networks: working out <em>how</em> a trained model computes its answers, not just whether they are right.
+          Every chart and interactive widget on this site is built from real experiments in this repository - from tiny two-layer transformers up to GPT-2 small and Qwen2.5.
+        </p>
+        <div class="hero-actions">
+          <a href="#ch1" data-nav="ch1" class="btn btn-primary">Start with Chapter 1</a>
+          <a href="#ch0" data-nav="ch0" class="btn btn-secondary">Need a math refresher? Start at Chapter 0</a>
+        </div>
+      </div>
+
+      <div class="callout callout-note">
+        <strong>How to read this guide:</strong> Before each major result, you will see a short <strong>Predict first</strong> card. Pick your intuition before revealing the real data - being surprised is where the understanding sticks.
+      </div>
+
+      <div class="chapter-grid">
+        <a href="#ch0" data-nav="ch0" class="chapter-card">
+          <div class="card-num">Chapter 0 - Optional</div>
+          <h3>The Math Behind It</h3>
+          <p>Vectors as arrows, dot products as overlap, softmax as probability, and why high-dimensional spaces are roomy.</p>
+          <span class="card-tag">Interactive dot-product &amp; softmax lab</span>
+        </a>
+
+        <a href="#ch1" data-nav="ch1" class="chapter-card">
+          <div class="card-num">Chapter 1</div>
+          <h3>How a Circuit Forms</h3>
+          <p>Train tiny transformers on repeated random phrases. Watch a two-head circuit emerge from scratch, break it, and trace the exact message path.</p>
+          <span class="card-tag">Live 16x16 attention &amp; door-ablation lab</span>
+        </a>
+
+        <a href="#ch2" data-nav="ch2" class="chapter-card">
+          <div class="card-num">Chapter 2</div>
+          <h3>Tracing a Circuit in GPT-2</h3>
+          <p>Find how GPT-2 small finishes "When Mary and John went to the store, John gave a drink to ___" using logit attribution and activation patching.</p>
+          <span class="card-tag">144-head heatmap &amp; circuit knockout</span>
+        </a>
+
+        <a href="#ch3" data-nav="ch3" class="chapter-card">
+          <div class="card-num">Chapter 3</div>
+          <h3>Breaking a Model into Features</h3>
+          <p>Why single neurons are messy (superposition), how sparse autoencoders pull concepts apart, and what happens when you push a feature too hard.</p>
+          <span class="card-tag">Superposition geometry &amp; steering slider</span>
+        </a>
+
+        <a href="#ch4" data-nav="ch4" class="chapter-card">
+          <div class="card-num">Chapter 4</div>
+          <h3>Reading Unspoken Thoughts</h3>
+          <p>Build four reading tools: the logit lens, linear probes, the refusal direction, and the Jacobian lens - then swap one concept for another inside GPT-2.</p>
+          <span class="card-tag">Logit lens vs J-lens layer scrubber</span>
+        </a>
+
+        <a href="#ch5" data-nav="ch5" class="chapter-card">
+          <div class="card-num">Chapter 5</div>
+          <h3>Does a Small Model Have a Workspace?</h3>
+          <p>Rerun the 2026 global workspace tests on Qwen2.5-0.5B and 1.5B. See what holds up, what comes back inconclusive, and what none of this shows about consciousness.</p>
+          <span class="card-tag">0.5B vs 1.5B concept-swap &amp; ablation explorer</span>
+        </a>
+      </div>
+
+      <div class="overview-meta">
+        <div>
+          <h4>Built for people who can code a little</h4>
+          <p>No calculus or PyTorch required. Every concept starts with a picture and a control you can drag, then links directly to the companion Jupyter notebooks if you want to run the code yourself.</p>
+        </div>
+        <div>
+          <h4>Real numbers, honest limits</h4>
+          <p>Nothing here is cherry-picked to make models look magical. Each chapter includes controls, failure cases, and a clear statement of what the experiments do - and do not - prove.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CHAPTER 0 -->
+    <section id="section-ch0" class="chapter-view" data-chapter="ch0">
+      <div id="ch0-mount"></div>
+    </section>
+
+    <!-- CHAPTER 1 -->
+    <section id="section-ch1" class="chapter-view" data-chapter="ch1">
+      <div id="ch1-mount"></div>
+    </section>
+
+    <!-- CHAPTER 2 -->
+    <section id="section-ch2" class="chapter-view" data-chapter="ch2">
+      <div id="ch2-mount"></div>
+    </section>
+
+    <!-- CHAPTER 3 -->
+    <section id="section-ch3" class="chapter-view" data-chapter="ch3">
+      <div id="ch3-mount"></div>
+    </section>
+
+    <!-- CHAPTER 4 -->
+    <section id="section-ch4" class="chapter-view" data-chapter="ch4">
+      <div id="ch4-mount"></div>
+    </section>
+
+    <!-- CHAPTER 5 -->
+    <section id="section-ch5" class="chapter-view" data-chapter="ch5">
+      <div id="ch5-mount"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>
+        Part of <a href="https://github.com/adamstebbing/mechanistic-interpretability" target="_blank" rel="noopener">Learning Mechanistic Interpretability</a>.
+        All charts render real data exported from projects <code>mi-00</code> through <code>mi-05</code>.
+      </p>
+      <p class="footer-sub">MIT License. Code and interactive explainers built with an agent.</p>
+    </div>
+  </footer>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

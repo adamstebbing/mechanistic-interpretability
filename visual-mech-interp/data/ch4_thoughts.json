@@ -1,0 +1,317 @@
+{
+  "logit_lens_paris": [
+    {
+      "layer": 0,
+      "rank_paris": 3894,
+      "top": [
+        " the",
+        " course",
+        " a",
+        " this"
+      ]
+    },
+    {
+      "layer": 1,
+      "rank_paris": 2991,
+      "top": [
+        " the",
+        " course",
+        " a",
+        " its"
+      ]
+    },
+    {
+      "layer": 2,
+      "rank_paris": 1522,
+      "top": [
+        " the",
+        " course",
+        " a",
+        " its"
+      ]
+    },
+    {
+      "layer": 3,
+      "rank_paris": 1162,
+      "top": [
+        " the",
+        " course",
+        " a",
+        " its"
+      ]
+    },
+    {
+      "layer": 4,
+      "rank_paris": 903,
+      "top": [
+        " the",
+        " its",
+        " course",
+        " Ar"
+      ]
+    },
+    {
+      "layer": 5,
+      "rank_paris": 854,
+      "top": [
+        " the",
+        " Ar",
+        " its",
+        " Dam"
+      ]
+    },
+    {
+      "layer": 6,
+      "rank_paris": 487,
+      "top": [
+        " the",
+        " Ar",
+        " Dam",
+        " Giants"
+      ]
+    },
+    {
+      "layer": 7,
+      "rank_paris": 256,
+      "top": [
+        " the",
+        " Ar",
+        " St",
+        " Mar"
+      ]
+    },
+    {
+      "layer": 8,
+      "rank_paris": 10,
+      "top": [
+        " Rome",
+        " La",
+        " St",
+        " Saint"
+      ]
+    },
+    {
+      "layer": 9,
+      "rank_paris": 2,
+      "top": [
+        " Marse",
+        " Paris",
+        " France",
+        " La"
+      ]
+    },
+    {
+      "layer": 10,
+      "rank_paris": 2,
+      "top": [
+        " Marse",
+        " Paris",
+        " Lyon",
+        " Saint"
+      ]
+    },
+    {
+      "layer": 11,
+      "rank_paris": 2,
+      "top": [
+        " Marse",
+        " Paris",
+        " Lyon",
+        " Nice"
+      ]
+    }
+  ],
+  "france_token_comparison": [
+    {
+      "layer": 2,
+      "logit": [
+        "'s",
+        ",",
+        " Press",
+        " Connection"
+      ],
+      "jlens": [
+        "France",
+        " France",
+        " French",
+        "French"
+      ]
+    },
+    {
+      "layer": 4,
+      "logit": [
+        "'s",
+        ",",
+        " and",
+        " Press"
+      ],
+      "jlens": [
+        "France",
+        " France",
+        " French",
+        "French"
+      ]
+    },
+    {
+      "layer": 6,
+      "logit": [
+        "'s",
+        ",",
+        " and",
+        " is"
+      ],
+      "jlens": [
+        "France",
+        " France",
+        " French",
+        "French"
+      ]
+    },
+    {
+      "layer": 8,
+      "logit": [
+        ",",
+        "'s",
+        " and",
+        " is"
+      ],
+      "jlens": [
+        " France",
+        "France",
+        " Hollande",
+        " Francois"
+      ]
+    }
+  ],
+  "einstein_token_jlens": [
+    {
+      "layer": 2,
+      "top": [
+        " Einstein",
+        " physicists",
+        " physicist",
+        " relativity",
+        "instein"
+      ]
+    },
+    {
+      "layer": 4,
+      "top": [
+        " Einstein",
+        " physicists",
+        " physicist",
+        " relativity",
+        " mathemat"
+      ]
+    },
+    {
+      "layer": 6,
+      "top": [
+        " Einstein",
+        " physicists",
+        " relativity",
+        " physicist",
+        " mathematician"
+      ]
+    },
+    {
+      "layer": 8,
+      "top": [
+        " Einstein",
+        " physicist",
+        " physicists",
+        " relativity",
+        " mathematician"
+      ]
+    }
+  ],
+  "jlens_published_cosine": [
+    {
+      "layer": 0,
+      "cosine": 0.962
+    },
+    {
+      "layer": 1,
+      "cosine": 0.962
+    },
+    {
+      "layer": 2,
+      "cosine": 0.973
+    },
+    {
+      "layer": 3,
+      "cosine": 0.975
+    },
+    {
+      "layer": 4,
+      "cosine": 0.977
+    },
+    {
+      "layer": 5,
+      "cosine": 0.979
+    },
+    {
+      "layer": 6,
+      "cosine": 0.984
+    },
+    {
+      "layer": 7,
+      "cosine": 0.988
+    },
+    {
+      "layer": 8,
+      "cosine": 0.991
+    },
+    {
+      "layer": 9,
+      "cosine": 0.994
+    },
+    {
+      "layer": 10,
+      "cosine": 0.998
+    }
+  ],
+  "refusal_direction": {
+    "model": "Small chat model (10 training pairs, 6 held-out pairs)",
+    "best_layer": 14,
+    "harmful_baseline_pct": 100,
+    "harmful_removed_pct": 0,
+    "harmless_add_sweep": [
+      {
+        "scale": 0.0,
+        "refusal_pct": 0
+      },
+      {
+        "scale": 0.5,
+        "refusal_pct": 83
+      },
+      {
+        "scale": 1.0,
+        "refusal_pct": 100
+      }
+    ]
+  },
+  "concept_swap_gpt2": {
+    "example_prompt": "The capital of France is",
+    "swap_from": "France",
+    "swap_to": "Italy",
+    "log_odds_before": -5.16,
+    "log_odds_after": -3.37,
+    "layers_tested": [
+      0,
+      2,
+      4,
+      6,
+      8,
+      10
+    ],
+    "fraction_moved_right_way": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ]
+  }
+}

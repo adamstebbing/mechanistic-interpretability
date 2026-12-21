@@ -18,3 +18,4 @@ __pycache__/
 # Run notebooks
 notebooks/executed/
 data/
+!visual-mech-interp/data/

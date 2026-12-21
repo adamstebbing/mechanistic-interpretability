@@ -1,0 +1,522 @@
+{
+  "toy_sweep": [
+    {
+      "density": 1.0,
+      "stored": 3,
+      "vectors": [
+        [
+          0.355,
+          -0.931
+        ],
+        [
+          -0.693,
+          -0.192
+        ],
+        [
+          -0.597,
+          -0.281
+        ],
+        [
+          -0.173,
+          -0.141
+        ],
+        [
+          -0.084,
+          -0.077
+        ]
+      ],
+      "norms": [
+        0.996,
+        0.719,
+        0.66,
+        0.223,
+        0.113
+      ]
+    },
+    {
+      "density": 0.5,
+      "stored": 3,
+      "vectors": [
+        [
+          0.799,
+          -0.599
+        ],
+        [
+          -0.614,
+          -0.813
+        ],
+        [
+          -0.746,
+          0.565
+        ],
+        [
+          -0.107,
+          -0.155
+        ],
+        [
+          -0.057,
+          -0.076
+        ]
+      ],
+      "norms": [
+        0.999,
+        1.019,
+        0.936,
+        0.188,
+        0.095
+      ]
+    },
+    {
+      "density": 0.3,
+      "stored": 4,
+      "vectors": [
+        [
+          0.884,
+          -0.507
+        ],
+        [
+          0.505,
+          0.88
+        ],
+        [
+          -0.868,
+          0.5
+        ],
+        [
+          -0.497,
+          -0.871
+        ],
+        [
+          0.0,
+          0.001
+        ]
+      ],
+      "norms": [
+        1.019,
+        1.014,
+        1.001,
+        1.002,
+        0.001
+      ]
+    },
+    {
+      "density": 0.15,
+      "stored": 5,
+      "vectors": [
+        [
+          1.034,
+          -0.341
+        ],
+        [
+          0.588,
+          0.907
+        ],
+        [
+          -0.703,
+          0.806
+        ],
+        [
+          -0.03,
+          -1.039
+        ],
+        [
+          -0.936,
+          -0.35
+        ]
+      ],
+      "norms": [
+        1.089,
+        1.081,
+        1.07,
+        1.04,
+        0.999
+      ]
+    },
+    {
+      "density": 0.05,
+      "stored": 5,
+      "vectors": [
+        [
+          1.092,
+          -0.316
+        ],
+        [
+          0.613,
+          0.949
+        ],
+        [
+          -0.722,
+          0.864
+        ],
+        [
+          0.02,
+          -1.124
+        ],
+        [
+          -1.053,
+          -0.395
+        ]
+      ],
+      "norms": [
+        1.136,
+        1.13,
+        1.126,
+        1.125,
+        1.125
+      ]
+    }
+  ],
+  "toy_sae_widths": [
+    {
+      "width": 20,
+      "dead_pct": 0,
+      "l0": 1.6,
+      "rebuilt_pct": 85,
+      "found": 15,
+      "total": 20
+    },
+    {
+      "width": 40,
+      "dead_pct": 0,
+      "l0": 2.1,
+      "rebuilt_pct": 86,
+      "found": 11,
+      "total": 20
+    },
+    {
+      "width": 160,
+      "dead_pct": 4,
+      "l0": 3.2,
+      "rebuilt_pct": 84,
+      "found": 8,
+      "total": 20
+    }
+  ],
+  "sae_curve": {
+    "steps": [
+      0,
+      100000,
+      200000,
+      300000,
+      400000,
+      500000,
+      600000,
+      700000,
+      800000,
+      900000,
+      1000000,
+      1100000,
+      1200000,
+      1300000,
+      1400000,
+      1500000,
+      1600000,
+      1700000,
+      1800000,
+      1900000,
+      2000000,
+      2100000,
+      2200000,
+      2300000,
+      2400000,
+      2500000,
+      2600000,
+      2700000,
+      2800000,
+      2900000,
+      3000000,
+      3100000,
+      3200000,
+      3300000,
+      3400000,
+      3500000,
+      3600000,
+      3700000,
+      3800000,
+      3900000
+    ],
+    "mse": [
+      5367.49,
+      140.59,
+      189.55,
+      176.85,
+      161.6,
+      149.8,
+      142.38,
+      133.21,
+      128.23,
+      121.34,
+      119.18,
+      114.27,
+      112.19,
+      108.67,
+      106.74,
+      103.92,
+      101.85,
+      100.7,
+      97.41,
+      96.66,
+      96.03,
+      94.16,
+      92.65,
+      91.31,
+      91.45,
+      90.45,
+      89.95,
+      89.82,
+      89.45,
+      89.17,
+      89.42,
+      89.97,
+      88.78,
+      88.9,
+      88.31,
+      87.88,
+      88.19,
+      87.52,
+      87.3,
+      86.7
+    ],
+    "l0": [
+      3053.8,
+      544.6,
+      207.2,
+      149.1,
+      123.4,
+      104.3,
+      92.9,
+      82.0,
+      75.9,
+      69.7,
+      66.5,
+      63.0,
+      60.8,
+      57.8,
+      55.6,
+      53.7,
+      51.8,
+      51.2,
+      50.3,
+      49.1,
+      48.1,
+      47.3,
+      46.7,
+      44.9,
+      44.3,
+      43.0,
+      43.0,
+      41.1,
+      40.6,
+      40.1,
+      39.2,
+      38.7,
+      37.7,
+      37.3,
+      37.1,
+      36.2,
+      36.2,
+      35.4,
+      35.2,
+      34.8
+    ]
+  },
+  "sae_comparison": {
+    "ours": {
+      "features": 6144,
+      "l0": 35.1,
+      "variance_pct": 78,
+      "dead_pct": 0.3,
+      "loss_recovered_pct": 96.8
+    },
+    "published": {
+      "features": 24576,
+      "l0": 159.4,
+      "variance_pct": 15,
+      "dead_pct": 0.1,
+      "loss_recovered_pct": 92.6
+    }
+  },
+  "feature_577_test": {
+    "id": 577,
+    "label": "Destination after a motion verb (travelled/flew/moved/returned to ...)",
+    "fires_pct": 0.82,
+    "auc_pct": 100,
+    "should_fire": [
+      {
+        "act": 5.8,
+        "text": "We flew to Tokyo last week."
+      },
+      {
+        "act": 7.3,
+        "text": "She finally moved to Australia."
+      },
+      {
+        "act": 6.2,
+        "text": "The ship returned to Hawaii in May."
+      },
+      {
+        "act": 5.7,
+        "text": "He travelled to Paris by train."
+      },
+      {
+        "act": 6.9,
+        "text": "They sailed to Brazil in 1920."
+      }
+    ],
+    "should_not": [
+      {
+        "act": 0.0,
+        "text": "The cat sat on the mat."
+      },
+      {
+        "act": 0.0,
+        "text": "He ate a sandwich for lunch."
+      },
+      {
+        "act": 0.0,
+        "text": "Tokyo is a very large city."
+      },
+      {
+        "act": 0.0,
+        "text": "The team won the match easily."
+      },
+      {
+        "act": 0.0,
+        "text": "She plays the violin well."
+      }
+    ],
+    "boundary_cases": [
+      {
+        "act": 0.0,
+        "token": "He",
+        "text": "He is moving to the next slide."
+      },
+      {
+        "act": 1.5,
+        "token": " stage",
+        "text": "They are heading to the final stage of the tournament."
+      },
+      {
+        "act": 0.8,
+        "token": " lake",
+        "text": "The road leads to the lake."
+      },
+      {
+        "act": 0.0,
+        "token": "I",
+        "text": "I gave the book to Maria."
+      },
+      {
+        "act": 0.5,
+        "token": " Tokyo",
+        "text": "She was happy to see Tokyo."
+      },
+      {
+        "act": 2.4,
+        "token": " Madrid",
+        "text": "The plane landed in Madrid."
+      },
+      {
+        "act": 1.6,
+        "token": " station",
+        "text": "The train arrives at the station at noon."
+      }
+    ]
+  },
+  "steering_examples": [
+    {
+      "feature": "Police / arrest feature",
+      "prompt": "The man was arrested by",
+      "outputs": {
+        "0": "The man was arrested by the police and charged with three counts of attempted murder.",
+        "15": "The man was arrested by the police and then, as he attempted to evade the police, was taken into custody.",
+        "40": "The man was arrested by the enforcement enforcement enforcement enforcement enforcement enforcement enforcement..."
+      }
+    },
+    {
+      "feature": "Feature 4826 (opening night / credits)",
+      "prompt": "The show was great.",
+      "outputs": {
+        "0": "The show was great. The writers and the actors were great. I love the characters. It's like we're in the middle of a movie.",
+        "15": "The show was great. The opening of the episode was a session for the opening day of ceremonies, and we were to make an appearance...",
+        "40": "The show was great. The minute of cinematic moments moments, session and of act day act act themes and moments moments..."
+      }
+    },
+    {
+      "feature": "Feature 5730 (Award)",
+      "prompt": "My favourite film last year won the 2016",
+      "outputs": {
+        "0": "My favourite film last year won the 2016 Oscar for Best Picture, and I love the way it depicts the experiences of women...",
+        "15": "My favourite film last year won the 2016 and which, as with so many, is still going to go to the very low-w highest show this year.",
+        "40": "My favourite film last year won the for and for, for, for. . for. for, for. for. for. show- for in"
+      }
+    }
+  ],
+  "feature_splitting": {
+    "our_feature": 6077,
+    "matches": [
+      {
+        "published_id": 21144,
+        "cosine": 0.91
+      },
+      {
+        "published_id": 14064,
+        "cosine": 0.9
+      },
+      {
+        "published_id": 7254,
+        "cosine": 0.87
+      },
+      {
+        "published_id": 7647,
+        "cosine": 0.66
+      }
+    ]
+  },
+  "ioi_feature_ablation": {
+    "baseline": 3.37,
+    "sae_rebuild": 1.4,
+    "k": [
+      1,
+      3,
+      10,
+      30,
+      100,
+      300
+    ],
+    "top_features": [
+      2.44,
+      1.6,
+      0.77,
+      0.37,
+      0.18,
+      0.13
+    ],
+    "random_features": [
+      3.37,
+      3.37,
+      3.38,
+      3.37,
+      3.36,
+      2.75
+    ],
+    "position_breakdown": [
+      {
+        "label": "Normal GPT-2",
+        "value": 3.37
+      },
+      {
+        "label": "Top 30 off at repeated name",
+        "value": 1.39
+      },
+      {
+        "label": "Top 30 off everywhere else",
+        "value": 1.11
+      },
+      {
+        "label": "Top 30 off everywhere",
+        "value": 0.37
+      }
+    ]
+  }
+}
